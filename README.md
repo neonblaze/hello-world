@@ -3,4 +3,4 @@ Just another repository
 
 ---
 
-A [Pupfish Soft](https://pupfishsoft.com) project.
+A [PupfishSoft](https://pupfishsoft.com) project.
